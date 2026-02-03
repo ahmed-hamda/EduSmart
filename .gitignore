@@ -1,0 +1,33 @@
+# ========================
+# Python / Flask
+# ========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.env
+instance/
+*.sqlite3
+
+# ========================
+# Logs
+# ========================
+*.log
+
+# ========================
+# Android / Gradle
+# ========================
+.gradle/
+build/
+local.properties
+*.iml
+.idea/
+captures/
+.externalNativeBuild/
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db

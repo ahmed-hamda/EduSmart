@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palette principale -->
+    <color name="purple_primary">#5E3DD9</color>
+    <color name="purple_primary_light">#EDE6FF</color>
+    <color name="background_light">#F9F6FF</color>
+
+    <!-- Couleurs texte -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Fond des cards -->
+    <color name="card_background">#FFFFFFFF</color>
+
+    <!-- Couleurs par défaut (si Android Studio les utilise) -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="blue_primary">#2979FF</color>
+    <color name="red_primary">#E53935</color>
+
+    <color name="green_primary">#43A047</color>  <!-- Vert Material -->
+
+
+</resources>

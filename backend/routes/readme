@@ -1,0 +1,7 @@
+
+to lunch the back app
+
+& C:/Users/USER/Desktop/backend/venv/Scripts/Activate.ps1
+
+
+flask run

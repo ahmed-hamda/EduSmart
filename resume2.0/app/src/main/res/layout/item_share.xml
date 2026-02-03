@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="16dp"
+    app:cardUseCompatPadding="true"
+    app:cardElevation="4dp"
+    app:cardBackgroundColor="@color/card_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Titre du partage -->
+        <TextView
+            android:id="@+id/txtShareTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Résumé Scrum – Chapitre 1"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:textColor="@color/text_primary"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Infos : de / date -->
+        <TextView
+            android:id="@+id/txtShareMeta"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="De : Prof. Sana  •  24/11/2025"
+            android:textSize="12sp"
+            android:textColor="@color/text_secondary"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Tag type + cours -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="8dp">
+
+            <!-- Tag type (Résumé / Quiz / Chapitre) -->
+            <TextView
+                android:id="@+id/txtShareType"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Résumé"
+                android:textSize="11sp"
+                android:textColor="@color/purple_primary"
+                android:paddingLeft="10dp"
+                android:paddingRight="10dp"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:background="@drawable/bg_tag" />
+
+            <!-- Cours -->
+            <TextView
+                android:id="@+id/txtShareCourse"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  •  Méthode Agile"
+                android:textSize="12sp"
+                android:textColor="@color/text_secondary"
+                android:layout_gravity="center_vertical" />
+        </LinearLayout>
+
+        <!-- Boutons d'actions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:weightSum="3">
+
+            <!-- 🔵 Ouvrir -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnOpenShare"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Ouvrir"
+                android:textAllCaps="false"
+                android:textSize="11sp"
+                style="@style/CourseActionButton.Blue" />
+
+            <!-- 🟢 Ajouter -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnAddToMyCourses"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Ajouter"
+                android:textAllCaps="false"
+                android:textSize="11sp"
+                style="@style/CourseActionButton.Green" />
+
+            <!-- 🔴 Supprimer -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnDeleteShare"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Supprimer"
+                android:textAllCaps="false"
+                android:textSize="11sp"
+                style="@style/CourseActionButton.Red" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
